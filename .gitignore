@@ -1,0 +1,24 @@
+# OS specific
+.DS_Store
+
+# Go
+# Ignoring generic binary patterns
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+# If you use a bin folder for builds
+bin/
+
+# Python (Based on assalamualaikum-fastapi-docker)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment & Secrets (Best practice for FastAPI/Docker)
+.env
+.env.*
+!.env.example
